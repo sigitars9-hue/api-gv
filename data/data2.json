@@ -5006,10 +5006,34 @@
           "type": "comic",
           "bucket": "data2",
           "id": "swordmaster-youngest-son-31"
+        },
+        {
+          "number": 32,
+          "title": "Chapter 32",
+          "publishedAt": "2026-11-28T08:38:00.000Z",
+          "thumbnail": "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/014-51tx5x.png",
+          "pages": [
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/001-fbvukd.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/002-7y9rbv.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/003-6ri84w.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/004-bvhxor.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/005-kc5mpz.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/006-ii5o2d.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/007-fnnukp.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/008-fxp9qb.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/009-ko4b89.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/010-rqvt8j.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/011-tsh5pu.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/012-ulch4j.jpg",
+            "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/013-u3tvpb.jpg"
+          ],
+          "type": "comic",
+          "bucket": "data2",
+          "id": "swordmaster-youngest-son-32"
         }
       ],
       "createdAt": "2026-10-16T02:23:03.367Z",
-      "updatedAt": "2026-11-28T08:38:14.984Z"
+      "updatedAt": "2026-11-28T08:40:08.769Z"
     }
   ],
   "chapters": {
@@ -7349,6 +7373,30 @@
       "type": "comic",
       "bucket": "data2",
       "id": "swordmaster-youngest-son-31"
+    },
+    "swordmaster-youngest-son-32": {
+      "number": 32,
+      "title": "Chapter 32",
+      "publishedAt": "2026-11-28T08:38:00.000Z",
+      "thumbnail": "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/014-51tx5x.png",
+      "pages": [
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/001-fbvukd.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/002-7y9rbv.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/003-6ri84w.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/004-bvhxor.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/005-kc5mpz.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/006-ii5o2d.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/007-fnnukp.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/008-fxp9qb.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/009-ko4b89.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/010-rqvt8j.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/011-tsh5pu.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/012-ulch4j.jpg",
+        "https://comicversedata.my.id/chapters/swordmaster-youngest-son/32/013-u3tvpb.jpg"
+      ],
+      "type": "comic",
+      "bucket": "data2",
+      "id": "swordmaster-youngest-son-32"
     }
   },
   "announcements": []
